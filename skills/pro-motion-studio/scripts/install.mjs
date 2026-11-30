@@ -21,7 +21,7 @@ if (path.resolve(dest) !== skill) {
 }
 console.log(`✓ skill installed → ${dest}`);
 
-const has = (cmd, a) => spawnSync(cmd, a, {encoding: 'utf8', shell: process.platform === 'win32'}).status === 0;
+const has = (cmd, a) => spawnSync(cmd, a, {encoding: 'utf8'}).status === 0;
 const [maj, min] = process.versions.node.split('.').map(Number);
 const nodeOk = maj > 22 || (maj === 22 && min >= 18);
 console.log(`${nodeOk ? '✓' : '✗'} Node ${process.versions.node}${nodeOk ? '' : ' (needs 22.18+; 24 LTS recommended)'}`);
