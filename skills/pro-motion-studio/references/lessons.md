@@ -19,6 +19,19 @@ them as examples of reasoning, not as templates.
 - **Too many rules kill a skill.** A version of this workflow that listed concrete style rules from past films was
   rejected as limiting. Methods travel between brands; styles don't.
 
+- **Every scene change should keep the motion going.** Slicing wipes and slicing logo reveals got rejected. What the
+  designer's references did instead: nothing is ever fully still, and a colour or a small element introduces the next
+  scene. Match movement and speed across the change so the eye can follow, and build a little anticipation.
+- **Dense product stories need room.** A 25 s film covering three tools was called rushed; 30–35 s let each tool be
+  understood.
+
+## Real UI
+
+- **The designer spotted every square placeholder icon.** When a real product is on screen, it must read as the
+  actual product: its own tool panels in the right places, real icons, real labels. Trace it from screenshots and
+  walkthrough videos before drawing anything.
+- **Captions sit in their own clear band.** Text showing through a UI window looked broken.
+
 ## Motion
 
 - **"Calm" means smoothed, not slow.** A camera that moves along keyed points shows its corners. Gaussian-smoothing

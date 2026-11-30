@@ -41,7 +41,7 @@ connections, a colour that floods, a crop, an angle, a sound. It appears in seve
 
 ## 6. Pacing
 
-- Social films: 15–30 s; never longer than the idea. 60 fps for UI and camera work; match a reference's fps when
+- Social films: 15–30 s; never longer than the idea. A dense product story (several tools or features) needs 30–35 s so each part can be understood. 60 fps for UI and camera work; match a reference's fps when
   cutting with it.
 - A hook by 1.5 s. Punches 0.5–0.75 s, bigger moves 1–2.5 s, holds 0.3–0.6 s within an act, ~1.5 s on the end card.
   No act under ~2 s. No empty beats.
@@ -67,6 +67,15 @@ Tend to fail:
 - anything that clips, pops, intersects or jumps.
 
 A push into a tiny target looks like a trick; push into something big.
+
+**Keep the motion going across every change.** Plan each hand-off as one element becoming the next scene: a shared
+element, matched speed and direction, or a colour that arrives just before the scene it introduces. A scene that
+stops dead and then starts again reads as an edit.
+
+## 7b. Captions
+
+Captions get their own clear band, never on top of a UI window or busy imagery. Use the same position, size and
+entrance for every caption in the film. Hold each one for at least its `readTime()`.
 
 ## 8. The brief (states, not vibes)
 
