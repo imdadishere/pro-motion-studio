@@ -1,0 +1,35 @@
+{
+  "name": "pro-motion-film",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A Remotion film built with the pro-motion-studio skill: beat grid, springs, generated score, review loop.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "stills": "node scripts/stills.mjs",
+    "preview": "remotion render src/index.ts Film out/preview.mp4 --scale=0.5 --codec=h264 --crf=20",
+    "render": "remotion render src/index.ts Film out/master.mp4 --codec=h264 --crf=8 --pixel-format=yuv420p",
+    "score": "node audio/score.mjs",
+    "mux": "node scripts/mux.mjs",
+    "review": "node ../scripts/review.mjs out/preview.mp4 --src src"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "@remotion/google-fonts": "4.0.545",
+    "@remotion/motion-blur": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

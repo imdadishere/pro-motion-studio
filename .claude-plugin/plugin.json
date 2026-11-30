@@ -1,0 +1,13 @@
+{
+  "name": "pro-motion-studio",
+  "version": "1.0.0",
+  "description": "Motion-director workflow for studio-quality motion graphics in code (Remotion + FFmpeg): beat-grid briefs, springs, generated music and sound effects, and a scored self-review loop.",
+  "author": {
+    "name": "Imdad",
+    "url": "https://github.com/imdadishere"
+  },
+  "homepage": "https://github.com/imdadishere/pro-motion-studio",
+  "repository": "https://github.com/imdadishere/pro-motion-studio",
+  "license": "MIT",
+  "keywords": ["motion-design", "remotion", "video", "animation", "motion-graphics", "sound-design", "ffmpeg", "skill"]
+}

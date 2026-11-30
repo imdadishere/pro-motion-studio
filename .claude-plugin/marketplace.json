@@ -1,0 +1,20 @@
+{
+  "name": "pro-motion-studio",
+  "owner": {
+    "name": "Imdad",
+    "url": "https://github.com/imdadishere"
+  },
+  "metadata": {
+    "description": "Pro Motion Studio: make studio-quality motion graphics with Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "pro-motion-studio",
+      "source": "./",
+      "description": "Motion-director workflow for studio-quality motion graphics in code (Remotion + FFmpeg): beat-grid briefs, springs, generated music and sound effects, and a scored self-review loop.",
+      "version": "1.0.0",
+      "category": "design",
+      "license": "MIT"
+    }
+  ]
+}
