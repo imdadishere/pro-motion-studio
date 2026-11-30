@@ -46,17 +46,20 @@ Pick one. All of them give your agent the same skill.
 npx skills add imdadishere/pro-motion-studio
 ```
 
-**Paste the link to your agent**
+**Paste the link to your agent** (Claude Code, Codex, Cursor…)
 
-> Install the skill from https://github.com/imdadishere/pro-motion-studio into my skills folder, then check that Node
-> and FFmpeg are installed.
+> Install https://github.com/imdadishere/pro-motion-studio
+
+The agent reads [AGENTS.md](AGENTS.md), which has the exact steps:
+1. It clones the repo and runs `node skills/pro-motion-studio/scripts/install.mjs`.
+2. The installer copies the skill into your skills folder and checks Node and FFmpeg.
+3. The agent tells you what's missing, then suggests a first prompt.
 
 **Manual**
 
 ```bash
-git clone https://github.com/imdadishere/pro-motion-studio
-# Claude Code: copy the skill folder into your skills directory
-cp -r pro-motion-studio/skills/pro-motion-studio ~/.claude/skills/
+git clone --depth 1 https://github.com/imdadishere/pro-motion-studio
+node pro-motion-studio/skills/pro-motion-studio/scripts/install.mjs   # → ~/.claude/skills (add --project for one project)
 ```
 
 On Windows the skills folder is `%USERPROFILE%\.claude\skills\`. For Claude apps that accept uploaded skills, zip the
