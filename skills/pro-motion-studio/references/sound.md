@@ -1,7 +1,9 @@
 # Sound
 
-Sound comes after the picture is locked. Effects tell the story and the music is the bed. You can't hear, so every
-decision is measured, and the person is asked to listen.
+Two orders, settled in the brief. **Picture leads** (the default): sound comes after the picture is locked.
+**Music leads**: they bring a track they love, and the film is planned on it from the first beat table (see "Music
+leads" below). Either way, effects tell the story. You can't hear, so every decision is measured, and the person is
+asked to listen.
 
 ## The clock
 
@@ -58,6 +60,22 @@ library usually sounds richer. Say so, and offer both.
    are searched there. Each sample's loudest 10 ms is placed on the event. To see a folder's sound lengths and peak
    positions, run `scripts/sfx-probe.mjs <folder>`.
 6. **Never reuse a track across films.** Keep a `music-used.md` list if you make many.
+
+## Music leads: plan the film on the track
+
+When they bring a track whose rhythm and flow they love, don't bolt it onto a finished edit. Plan on it.
+
+1. **Measure it before the brief.** BPM and phase (`beatgrid.mjs`), key (`music-key.mjs`), the energy curve
+   (`rms.mjs`, `music-character.mjs`). Ask them to name the moments they love in it ("the snare roll at 0:12").
+2. **Map it.** Write the track's map in `BRIEF.md`: intro, builds, drops, breaks, the last hit, each with its beat and
+   seconds. Mark the accents worth a cut or a hit.
+3. **Cut the track to length first.** Splice at downbeats (5 ms crossfades) so its arc fits the film; keep the drop.
+   That edit is now the timeline.
+4. **Write the beat table on the map.** The biggest reveal on the drop. A hold where the track breathes. Type on the
+   accents. The end card on the last hit, held through the tail.
+5. **Preview on the track, every time.** Motion judged in silence lies when the music leads.
+6. **Effects last, and fewer.** After the lock, add only what the track doesn't already give. Its own hits are often
+   the sound design.
 
 ## Sound design rules (both routes)
 

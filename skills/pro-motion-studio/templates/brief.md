@@ -10,6 +10,7 @@ an OK. Write states, not vibes: what is on screen, and when.
 - **Assets**: <marks, fonts (local files), components, photos>
 - **Copy they gave** (verbatim): <lines>
 - **Sound**: <generated score / their library or a licensed track / voiceover / silent>; never a track used in another film
+- **Who leads**: <picture (sound after the lock) / music (the film is planned on the track)>
 - **Delivery folder**: <where the files go>
 
 ## 2. Direction
@@ -22,6 +23,8 @@ an OK. Write states, not vibes: what is on screen, and when.
 
 ## 3. Structure (the beat grid; also the shot list)
 Music: <generated, or track name>, <BPM>, beat 0 = <s into the track>. Every row becomes a name in `beats.ts`.
+When music leads, write the track's map first (intro, builds, drop, break, last hit: beat and seconds), then put the
+states on it.
 
 | Beat | Frame | On screen (state) | Motion | Sound cue (visible cause) | Hand-off to next |
 |---|---|---|---|---|---|
@@ -39,8 +42,9 @@ Text holds: at least `readTime(line)` (0.6 s + 0.3 s per word).
 ## 6. Gates
 - [ ] Brief OK
 - [ ] Storyboard of real stills OK
-- [ ] Silent half-res preview, self-review scores all 8+ (`review_log.md`)
+- [ ] Music leads only: track measured, mapped and cut to length
+- [ ] Half-res preview (silent, or on the track when music leads), self-review scores all 8+ (`review_log.md`)
 - [ ] Motion locked by them
-- [ ] Sound and voiceover (−14 LUFS, stems clean)
+- [ ] Sound and voiceover, or effects and mix when music leads (−14 LUFS, stems clean)
 - [ ] Other ratios
 - [ ] Final delivered, superseded renders cleared

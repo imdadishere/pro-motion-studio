@@ -27,7 +27,7 @@ that harness, built from a working designer's production process:
 | **Springs, not easing presets** | Springs in designer terms (duration + bounce), `track()` for chained moves, smoothed camera paths, ramped motion blur. |
 | **Sound in code** | A generated score (drums, bass, pads, arps in any key at the film's BPM) and synthesized effects (whooshes as long as their moves, risers that end on the drop). Or your own library, measured. |
 | **A critique loop** | `review.mjs` makes contact sheets, a phone-size test, strips of the fastest moves, and finds one-frame jumps and flicker. The agent scores 9 criteria and fixes the 3 worst before you see anything. |
-| **Gates** | Brief → storyboard → silent preview → your lock → sound → formats → final. |
+| **Gates** | Brief → storyboard → preview → your lock → sound → formats → final. Or music first: bring a track you love and the film is planned on its drops and accents. |
 
 ## Install
 
@@ -87,8 +87,9 @@ Animate our logo from this Figma frame: <link>. Systemic, precise brand.
 Give me three directions first.
 ```
 
-The agent will ask up to five questions, write `BRIEF.md`, show you real stills, then a silent preview it has already
-reviewed. Sound comes once you've locked the motion.
+The agent will ask up to five questions, write `BRIEF.md`, show you real stills, then a preview it has already
+reviewed. By default the picture leads and sound comes once you've locked the motion. Bring a track you love and it
+flips: the agent maps the track's sections and drops first and plans every beat on them.
 
 ## How it works
 

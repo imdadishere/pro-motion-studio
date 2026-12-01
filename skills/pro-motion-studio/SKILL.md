@@ -25,8 +25,13 @@ a motion kit with good defaults, a score locked to the same grid, and a critique
    camera: things assembling, a camera move with depth, type with timing, a colour that becomes the next scene.
 4. **Measure instead of guessing.** Tempo, key and loudness of music; curves and cut rhythm of references; colours
    from the files; text reading time. You can't hear audio, so say so and measure it.
-5. **Gates, in order.** Brief → storyboard of real stills → silent preview → their lock → sound → other formats →
-   final. Each gate saves a whole round of rework. Never skip one, never merge two.
+5. **Gates, in order, and the order depends on who leads.** Settle it in the brief:
+   - **Picture leads** (the default): brief → storyboard of real stills → silent preview → their lock → sound →
+     other formats → final.
+   - **Music leads** (they bring a track they love, or the rhythm *is* the idea): brief → the track measured, mapped
+     and cut to length → the beat table written on that map → storyboard → preview *on the track* → their lock →
+     effects and mix → other formats → final.
+   Each gate saves a whole round of rework. Never skip one, never merge two.
 6. **Review yourself before they do.** Run `scripts/review.mjs` on every preview, score it, fix the three lowest, and
    only send at 8+ everywhere (or after three rounds, with an honest note).
 7. **Deterministic.** No `Math.random`, `Date`, timers or CSS transitions/animations. Use `rng(seed)` and the frame.
@@ -69,18 +74,23 @@ Read `references/direction.md`. Write the brief from `templates/brief.md` into t
 - **the beat table**: every state on screen at a beat of the music, with its motion, its sound and its hand-off;
 - a must-not-show list.
 
-Choose the tempo now: it is the film's clock. With their own track, measure its BPM; generated, pick one that fits
-the character (calm 90–105, product 110–124, energetic 125–140). Put it in `src/beats.ts`; every event is
-`at(beat)`. Get their OK on the brief before building.
+Decide now who leads, picture or music (ground rule 5), and choose the tempo: it is the film's clock.
+- **Music leads:** measure the track first (`references/sound.md`, "Music leads"). Map its sections, drops and
+  accents, and write the beat table on that map: the big reveal on the drop, holds where the track breathes, cuts
+  on its accents. Don't force the track under a story; let it shape the acts.
+- **Picture leads:** with their own track, measure its BPM; generated, pick one that fits the character (calm 90–105,
+  product 110–124, energetic 125–140).
+Put it in `src/beats.ts`; every event is `at(beat)`. Get their OK on the brief before building.
 
 ## Phase 3 · Storyboard of real stills
 
 Build rough versions of the key states and render them as stills (`node scripts/stills.mjs board 0.5 <frames…>`).
 Six to nine frames that tell the story. They react to frames far better than to words. Adjust, then animate.
 
-## Phase 4 · Build the silent film
+## Phase 4 · Build the film (silent, or on the track when music leads)
 
-Read `references/motion.md`. Use `src/lib/motion.ts` (springs in designer terms, `track()` for values that change
+Read `references/motion.md`. When music leads, every preview plays with the track: the music is the timeline, so
+judge the motion against it, never in silence. Use `src/lib/motion.ts` (springs in designer terms, `track()` for values that change
 target several times, `smooth()` for camera paths, `shutter()` for motion blur) and `src/lib/type.tsx`. Keep timing
 in `beats.ts` only. Render half-res previews (`npm run preview`); for a big change, render only that section.
 
@@ -95,7 +105,8 @@ fresh subagent to score the same pack against `BRIEF.md`: self-review is biased.
 
 ## Phase 6 · Lock, then sound
 
-Only after they lock the picture. Read `references/sound.md`. Three routes, per film:
+Picture leads: sound starts only after they lock the picture. Music leads: the track is already in, so this phase is
+effects, ducking and the mix. Read `references/sound.md`. Three routes, per film:
 - **Generated** (no files needed): `audio/score.mjs` builds drums, bass, pads and arps in a key on the film's BPM, and
   synthesizes every effect (ticks, pops, whooshes as long as their move, risers that end on the drop, impacts,
   shimmers), all from the same `beats.ts`.
